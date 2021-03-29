@@ -1,0 +1,21 @@
+# Algoritmos racistas: a hiper-ritualização da solidão da mulher negra em bancos de imagens digitais
+
+CARRERA, Fernanda  and  CARVALHO, Denise. Algoritmos racistas: a hiper-ritualização da solidão da mulher negra em bancos de imagens digitais. Galáxia (São Paulo) [online]. 2020, n.43, pp.99-114.  Epub Mar 20, 2020. ISSN 1982-2553.  https://doi.org/10.1590/1982-25532020141614.
+
+## 1. Fichamento de Conteúdo
+
+O artigo trata de algoritmos em mecanismos de busca e seus vieses possivelmente racistas. Ele analisa três bancos de imagens digitais (Getty Images, Shutterstock e Stock Photos) buscando as palavras, em inglês, "_family_", "_white family_" e "_black family_", para mostrar, de acordo com o conceito de "hiper-ritualização" de gênero de Erving Goffman, se a imagem de família (mulher, homem e casal de filhos) se aplica ao contexto negro ou fortalece a "solidão da mulher negra". As autoras estudam em cima de três hipóteses, hipótese A: pesquisando por representações de famílias nesses bancos de imagem, terão mais mulheres negras sozinhas do que mulheres brancas. Hipótese B: Pesquisando por "_white family_", terão mais imagens de famílias negras "infiltradas" em comparação com famílias brancas infiltradas quando se pesquisa "_black family_". Hipótese C: Pesquisando apenas pelo termo genérico "_family_", resultará em maioria de famílias brancas. Os resultados de cada hipótese foram os seguintes: hipótese A: No total, utilizando a palavra-chave "_black family_" nos três bancos de imagem, de 792 imagens, 111 representavam mulheres negras sozinhas, sendo 14,01% dos resultados. Já utilizando "_white family_", das 800 imagens totais, 74 representavam mulheres brancas sozinhas, sendo 9,25% dos resultados. Na hipótese B: Utilizando a palavra-chave "_white family_", em um total de 800 imagens, tendo 90 imagens de famílias de outras raças, sendo 11,25%. Já utilizando a palavra-chave "_black family_", totaliza-se 35 imagens de famílias de outras raças em um total de 792 imagens, sendo 4,42%. E, por fim, hipótese C: Tendo um total de 920 imagens, 534 eram famílias totalmente brancas, sendo 58,04%; 58 eram famílias totalmente negras, sendo 6,30%; e 57 famílias de outras raças ou inter-raciais, 6,19%. Algumas imagens que não corresponderam a nenhuma das opções desse caso totalizaram 29,47%.
+
+## 2. Fichamento Bibliográfico
+
+* _White family_ (família branca) é uma família totalmente branca. (página 105-111)
+* _Black family_ (família negra) é um família totalmente negra. (página 105-111)
+* _Chatbots_ (robôs de conversa) são programas de computador que tentam simular um ser humano durante conversas com pessoas. (página 100)
+* _Gender Advertisements_ (propaganda de gênero) são imagens publicitárias com estereótipos de gênero. Também é o livro de Erving Goffman(1979) (página 102)
+
+## 3. Fichamento de Citações
+
+* "Considerando que o fator solidão relaciona-se também à ausência de parceiros sexuais e afetivos, aqui, restringiu-se a análise à categoria “family”, proposta por Goffman (1979), mas agora inserindo a variável raça na problematização e discussão dos resultados. Se, segundo o autor, a família nuclear em geral é composta por homem, mulher, filho e filha, seria essa a composição familiar no contexto negro?"
+* "Importante destacar que a análise se baseou na presença ou ausência de homens no contexto visual da imagem, isto é, foram contabilizadas para a categoria de “mulheres sozinhas”  apenas  aquelas  imagens  que  não  apresentam  nenhum  indivíduo  do  gênero  masculino.  Sendo  assim,  imagens  com  duas  ou  mais  mulheres,  assim  como  mulheres com filhos sem presença paterna ou cônjuge, foram consideradas “mulheres sozinhas”. "
+* "Pôde-se perceber que as imagens consideradas mais “relevantes” (filtro dos próprios sites) associavam a palavra-chave “family” a mulheres negras desacompanhadas com mais frequência do que a mulheres brancas, assim como, adicionalmente, foi percebido que os homens negros também aparecem mais sozinhos que os homens brancos. Nesse sentido, entende-se que há, de fato, hiper-ritualização imagética do preterimento afetivo aos negros, sobretudo à mulher negra, manifestado tanto pelo campo produtivo das imagens quanto pelas escolhas algorítmicas que atribuem relevância a estas representações."
+
